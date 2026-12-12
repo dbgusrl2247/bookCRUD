@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jvision._7.ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-12T08:57:44.078Z" hostname="USER" time="4.848">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.jvision._7.ApplicationTests" time="0.356"/>
+  <system-out><![CDATA[17:57:44.246 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.jvision._7.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:57:44.330 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.jvision._7.Application for test class com.jvision._7.ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-12T17:57:44.718+09:00  INFO 33088 --- [202318017] [    Test worker] com.jvision._7.ApplicationTests          : Starting ApplicationTests using Java 17.0.21.1 with PID 33088 (started by dbgus in C:\Users\dbgus\Downloads\202318017\202318017)
+2026-12-12T17:57:44.719+09:00  INFO 33088 --- [202318017] [    Test worker] com.jvision._7.ApplicationTests          : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T17:57:45.257+09:00  INFO 33088 --- [202318017] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T17:57:45.310+09:00  INFO 33088 --- [202318017] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 2 JPA repository interfaces.
+2026-12-12T17:57:45.747+09:00  INFO 33088 --- [202318017] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T17:57:45.978+09:00  INFO 33088 --- [202318017] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:e709d924-7d31-44fe-90f7-f4d977805afa user=SA
+2026-12-12T17:57:45.979+09:00  INFO 33088 --- [202318017] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T17:57:46.013+09:00  INFO 33088 --- [202318017] [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-12T17:57:46.089+09:00  INFO 33088 --- [202318017] [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-12T17:57:46.617+09:00  INFO 33088 --- [202318017] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T17:57:46.697+09:00  INFO 33088 --- [202318017] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:e709d924-7d31-44fe-90f7-f4d977805afa]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: E709D924-7D31-44FE-90F7-F4D977805AFA/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-12T17:57:47.481+09:00  INFO 33088 --- [202318017] [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T17:57:47.528+09:00  INFO 33088 --- [202318017] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T17:57:47.596+09:00  INFO 33088 --- [202318017] [    Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-12T17:57:48.007+09:00  WARN 33088 --- [202318017] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-12T17:57:48.390+09:00  INFO 33088 --- [202318017] [    Test worker] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:e709d924-7d31-44fe-90f7-f4d977805afa'
+2026-12-12T17:57:48.555+09:00  INFO 33088 --- [202318017] [    Test worker] com.jvision._7.ApplicationTests          : Started ApplicationTests in 4.074 seconds (process running for 5.355)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

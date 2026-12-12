@@ -1,0 +1,9 @@
+{{>layout/header}}
+<h1>도서 목록</h1>
+<ul class="list-group">
+{{#books}}
+    <li class="list-group-item"><a href="/books/{{id}}">{{title}}</a> · {{author}}</li>
+{{/books}}
+</ul>
+{{^books}}<p>등록된 도서가 없습니다.</p>{{/books}}
+{{>layout/footer}}

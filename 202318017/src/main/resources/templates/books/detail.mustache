@@ -1,0 +1,37 @@
+{{>layout/header}}
+{{#book}}
+<h1>{{title}}</h1>
+<dl>
+    <dt>저자</dt><dd>{{author}}</dd>
+    <dt>출판사</dt><dd>{{publisher}}</dd>
+    <dt>가격</dt><dd>{{price}}</dd>
+</dl>
+<div class="d-flex flex-wrap gap-2 mb-4">
+    <a class="btn btn-outline-secondary" href="/books">목록</a>
+    <a class="btn btn-outline-primary" href="/books/{{id}}/edit">수정</a>
+    <form action="/books/{{id}}/delete" method="post">
+        <button class="btn btn-outline-danger" type="submit">도서 삭제</button>
+    </form>
+</div>
+
+<h2>한줄평</h2>
+<form class="mb-3" action="/books/{{id}}/comments" method="post">
+    <label class="form-label" for="comment-content">내용</label>
+    <div class="input-group">
+        <input class="form-control" id="comment-content" name="content" maxlength="{{commentMaxLength}}" required>
+        <button class="btn btn-primary" type="submit">등록</button>
+    </div>
+</form>
+{{/book}}
+<ol class="list-group list-group-numbered">
+{{#comments}}
+    <li class="list-group-item d-flex gap-2">
+        <div class="text-break">
+            <div>{{content}}</div>
+            <small class="text-muted">{{writtenAt}}</small>
+        </div>
+    </li>
+{{/comments}}
+</ol>
+{{^comments}}<p>아직 한줄평이 없습니다.</p>{{/comments}}
+{{>layout/footer}}

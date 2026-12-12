@@ -1,0 +1,11 @@
+{{>layout/header}}
+<h1>도서 등록</h1>
+<form action="/books" method="post">
+    <p><label class="w-100">제목 <input class="form-control" name="title" required></label></p>
+    <p><label class="w-100">저자 <input class="form-control" name="author" required></label></p>
+    <p><label class="w-100">출판사 <input class="form-control" name="publisher" required></label></p>
+    <p><label class="w-100">가격 <input class="form-control" type="number" name="price" min="0" step="any" required></label></p>
+    <button class="btn btn-primary" type="submit">저장</button>
+    <a class="btn btn-outline-secondary" href="/books">목록</a>
+</form>
+{{>layout/footer}}

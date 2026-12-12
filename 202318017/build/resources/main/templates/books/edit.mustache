@@ -1,0 +1,13 @@
+{{>layout/header}}
+<h1>도서 수정</h1>
+{{#book}}
+<form action="/books/{{id}}" method="post">
+    <p><label class="w-100">제목 <input class="form-control" name="title" value="{{title}}" required></label></p>
+    <p><label class="w-100">저자 <input class="form-control" name="author" value="{{author}}" required></label></p>
+    <p><label class="w-100">출판사 <input class="form-control" name="publisher" value="{{publisher}}" required></label></p>
+    <p><label class="w-100">가격 <input class="form-control" type="number" name="price" value="{{price}}" min="0" step="any" required></label></p>
+    <button class="btn btn-primary" type="submit">저장</button>
+    <a class="btn btn-outline-secondary" href="/books/{{id}}">취소</a>
+</form>
+{{/book}}
+{{>layout/footer}}
